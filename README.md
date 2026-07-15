@@ -40,27 +40,7 @@ My interests include **AI Engineering, Large Language Models, Autonomous AI Agen
 <img src="https://skillicons.dev/icons?i=python,java,javascript,react,nextjs,nodejs,fastapi,express,mongodb,mysql,docker,git,github,linux,aws,azure,tensorflow,pytorch&perline=6"/>
 </p>
 
----
 
-# GitHub Analytics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KairamAkshay&show_icons=true&theme=transparent&hide_border=true"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=KairamAkshay&theme=transparent&hide_border=true"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KairamAkshay&theme=github-compact&hide_border=true"/>
-
-</div>
-
----
 
 # Current Focus
 
