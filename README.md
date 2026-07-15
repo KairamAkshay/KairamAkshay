@@ -1,45 +1,62 @@
-<div align="left">
+<div align="center">
 
-# Hi, I'm Akshay
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=18&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&width=850&lines=✦+++++++++++++++✦++++++++++++++++✦+++++++++++++++✦" />
 
-### AI Engineer • Full-Stack Developer • Problem Solver
+# Hi, I'm Akshay 👋
 
-Building intelligent software that combines artificial intelligence, scalable engineering, and thoughtful user experiences.
+### Engineering intelligence with purpose.
+
+Building AI systems that combine intelligent reasoning, scalable engineering, and thoughtful user experiences.
 
 <br>
 
-`Python` `Machine Learning` `LLMs` `AI Agents` `Computer Vision` `React` `FastAPI` `Docker` `AWS`
+<p>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-111111?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Agents-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Full--Stack-111111?style=for-the-badge"/>
+</p>
+
+<a href="https://github.com/YOUR_USERNAME">GitHub</a> •
+<a href="https://www.linkedin.com/in/akshay-kairam/">LinkedIn</a> •
+<a href="mailto:YOUR_EMAIL">Email</a>
+
+</div>
 
 ---
 
-### About
+## About
 
-I'm a B.Tech student specializing in Artificial Intelligence & Machine Learning with a passion for building intelligent systems that solve real-world problems.
+I'm an Artificial Intelligence & Machine Learning student passionate about building software that goes beyond automation to intelligent decision-making.
 
-My interests span AI engineering, autonomous agents, backend systems, and modern web technologies. I enjoy turning ambitious ideas into polished, production-ready software while continuously learning and experimenting with emerging technologies.
-
----
-
-### What Drives Me
-
-• Designing AI systems that are practical and reliable.
-
-• Writing clean, maintainable software.
-
-• Learning by building products from scratch.
-
-• Creating technology that people genuinely enjoy using.
+My interests lie in AI Engineering, Large Language Models, Autonomous Agents, Backend Systems, and scalable software architecture. I enjoy transforming ambitious ideas into polished, production-ready applications through continuous experimentation and engineering discipline.
 
 ---
 
-### Currently Exploring
+## Technical Focus
 
-Artificial Intelligence • Multi-Agent Systems • Large Language Models • AI Infrastructure • Cloud Technologies
+- Artificial Intelligence
+- Machine Learning
+- Large Language Models
+- Autonomous AI Agents
+- Full-Stack Development
+- Cloud & Infrastructure
 
 ---
 
-### Connect
+## Engineering Principles
 
-GitHub • LinkedIn • Portfolio • Email
+- Build with purpose.
+- Keep complexity invisible.
+- Prioritize clarity over cleverness.
+- Learn continuously.
+- Ship. Measure. Improve.
+
+---
+
+<div align="center">
+
+*"The best technology feels effortless."*
 
 </div>
