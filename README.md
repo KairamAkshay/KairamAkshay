@@ -1,119 +1,45 @@
-<div align="center">
+<div align="left">
 
-# > boot sequence initiated...
+# Hi, I'm Akshay
 
-```text
-█████████████████████████████████ 100%
+### AI Engineer • Full-Stack Developer • Problem Solver
 
-SYSTEM ONLINE
+Building intelligent software that combines artificial intelligence, scalable engineering, and thoughtful user experiences.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+<br>
 
-AKSHAY // AI ENGINEER
-
-STATUS          : ONLINE
-MODE            : BUILD
-FOCUS           : Artificial Intelligence
-SPECIALIZATION  : LLMs • AI Agents • Full-Stack AI
-LOCATION        : India
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-> Initializing reasoning engine...
-
-✔ Intelligence Loaded
-✔ Creativity Enabled
-✔ Continuous Learning Active
-
-Ready.
-```
-
-*"Building software that learns, reasons, and evolves."*
-
-[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) •
-[Portfolio](https://YOUR_PORTFOLIO) •
-[Email](mailto:YOUR_EMAIL)
-
-</div>
+`Python` `Machine Learning` `LLMs` `AI Agents` `Computer Vision` `React` `FastAPI` `Docker` `AWS`
 
 ---
 
-## > whoami
+### About
 
-I'm an AI & Machine Learning student focused on engineering intelligent systems that combine modern AI, scalable software, and thoughtful design.
+I'm a B.Tech student specializing in Artificial Intelligence & Machine Learning with a passion for building intelligent systems that solve real-world problems.
 
-I enjoy building solutions where machine intelligence meets real-world applications.
-
----
-
-## > skills --list
-
-```text
-Languages
-├── Python
-├── Java
-├── JavaScript
-└── SQL
-
-Artificial Intelligence
-├── Machine Learning
-├── Deep Learning
-├── Large Language Models
-├── AI Agents
-└── Computer Vision
-
-Development
-├── React
-├── Next.js
-├── Node.js
-├── FastAPI
-└── Express
-
-Infrastructure
-├── Docker
-├── AWS
-├── Azure
-├── Git
-└── Linux
-```
+My interests span AI engineering, autonomous agents, backend systems, and modern web technologies. I enjoy turning ambitious ideas into polished, production-ready software while continuously learning and experimenting with emerging technologies.
 
 ---
 
-## > philosophy
+### What Drives Me
 
-```bash
-while(alive){
-    Learn();
-    Build();
-    Improve();
-    Repeat();
-}
-```
+• Designing AI systems that are practical and reliable.
 
----
+• Writing clean, maintainable software.
 
-## > system_status
+• Learning by building products from scratch.
 
-```text
-Learning           ████████████████ 100%
-
-Curiosity          ████████████████ 100%
-
-Coffee             ████████░░░░░░░░ 45%
-
-Bugs               ███████████████░ 92%
-```
+• Creating technology that people genuinely enjoy using.
 
 ---
 
-<div align="center">
+### Currently Exploring
 
-```
-> exit
+Artificial Intelligence • Multi-Agent Systems • Large Language Models • AI Infrastructure • Cloud Technologies
 
-Connection closed.
+---
 
-Until the next commit.
-```
+### Connect
+
+GitHub • LinkedIn • Portfolio • Email
 
 </div>
